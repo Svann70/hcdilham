@@ -1,0 +1,190 @@
+.gform-body {
+  background-color: #F0EBF8;
+  min-height: 100vh;
+  padding: 24px 16px;
+  font-family: 'Roboto', 'Inter', sans-serif;
+  color: #202124;
+}
+
+.gform-container {
+  max-width: 640px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.gform-card {
+  background-color: #FFFFFF;
+  border-radius: 8px;
+  border: 1px solid #DADCE0;
+  padding: 24px;
+}
+
+.gform-header-card {
+  border-top: 8px solid #673AB7;
+}
+
+.gform-title {
+  font-size: 2rem;
+  font-weight: 400;
+  color: #202124;
+  margin-bottom: 12px;
+  line-height: 1.35;
+}
+
+.gform-desc {
+  font-size: 0.875rem;
+  color: #202124;
+  line-height: 1.5;
+}
+
+.gform-user-info {
+  font-size: 0.875rem;
+  color: #5F6368;
+  padding: 12px 0;
+  border-top: 1px solid #DADCE0;
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gform-question {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #202124;
+  margin-bottom: 16px;
+}
+
+.gform-required-asterisk {
+  color: #D93025;
+}
+
+/* Linear Scale (Rating) */
+.gform-scale-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 16px 0;
+}
+
+.gform-scale-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.gform-scale-label {
+  font-size: 0.875rem;
+  color: #202124;
+}
+
+.gform-radio {
+  width: 20px;
+  height: 20px;
+  accent-color: #673AB7;
+  cursor: pointer;
+}
+
+.gform-scale-edge {
+  font-size: 0.875rem;
+  color: #202124;
+  margin-bottom: 24px;
+}
+
+/* Multiple Choice */
+.gform-choice-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.gform-choice-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.gform-choice-label {
+  font-size: 0.875rem;
+  color: #202124;
+  cursor: pointer;
+}
+
+/* Text Input */
+.gform-textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #DADCE0;
+  padding: 8px 0;
+  font-size: 0.875rem;
+  color: #202124;
+  resize: none;
+  background: transparent;
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.gform-textarea:focus {
+  border-bottom: 2px solid #673AB7;
+  padding-bottom: 7px;
+}
+
+/* Submit Button */
+.gform-submit-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.gform-btn {
+  background-color: #673AB7;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 24px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.gform-btn:hover {
+  background-color: #5E35B1;
+}
+
+.gform-btn-clear {
+  background: transparent;
+  color: #673AB7;
+  border: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.gform-btn-clear:hover {
+  background: rgba(103, 58, 183, 0.04);
+}
+
+/* Error Message */
+.gform-error {
+  color: #D93025;
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.gform-error-box {
+  border: 1px solid #D93025;
+}
