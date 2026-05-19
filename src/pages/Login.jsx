@@ -5,8 +5,6 @@ import './pages.css';
 
 const Login = () => {
   const [role, setRole] = useState('student');
-  const [username, setUsername] = useState('');
-  const [password, setPassword] = useState('');
   const navigate = useNavigate();
 
   const handleLogin = (e) => {
@@ -46,35 +44,11 @@ const Login = () => {
           </button>
         </div>
 
-        <form onSubmit={handleLogin} className="delay-2">
-          <div className="input-group">
-            <label className="input-label">Identitas</label>
-            <input 
-              type="text" 
-              className="input-field" 
-              placeholder="NIM atau NIP Anda" 
-              value={username}
-              onChange={(e) => setUsername(e.target.value)}
-              required
-            />
-          </div>
-          
-          <div className="input-group">
-            <label className="input-label">Kata Sandi</label>
-            <input 
-              type="password" 
-              className="input-field" 
-              placeholder="Masukkan kata sandi" 
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              required
-            />
-          </div>
-
-          <button type="submit" className="btn-primary login-submit">
+        <div className="delay-2" style={{ marginTop: '20px' }}>
+          <button onClick={handleLogin} className="btn-primary login-submit">
             Masuk ke Sistem <LogIn size={16} />
           </button>
-        </form>
+        </div>
       </div>
     </div>
   );
